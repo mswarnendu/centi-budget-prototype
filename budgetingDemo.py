@@ -1,6 +1,6 @@
 def main():
     startup = input(
-        "Welcome to Centi, your personal budgeting companion. Press Enter to continue.\n")
+        "Welcome to Cently, I'm your personal budgeting companion, Centi. Press Enter to continue.\n")
     spendingHistory = []
     consent = input(
         "Centi: First, I'd like to ask some questions to understand your budget. Press Enter to continue.\n")
